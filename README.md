@@ -1,5 +1,5 @@
 # 🐉 Proyecto 8: DragonCatcher MP3
-**University Project - Emulador de aTube Catcher sin gusanos**
+**University Project - Emulador de mp3 Catcher sin gusanos**
 
 Este programa fue desarrollado como proyecto universitario para extraer audio de videos de forma limpia y segura. 
 
